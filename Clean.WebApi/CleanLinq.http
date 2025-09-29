@@ -1,0 +1,6 @@
+@CleanLinq_HostAddress = http://localhost:5155
+
+GET {{CleanLinq_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
